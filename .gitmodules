@@ -4,3 +4,6 @@
 [submodule "101-pi-serial-models"]
 	path = 101-pi-serial-models
 	url = https://github.com/dream2physical/101-pi-serial-models.git
+[submodule "104-unitreerobotics"]
+	path = 104-unitreerobotics
+	url = https://github.com/dream2physical/104-unitreerobotics.git
