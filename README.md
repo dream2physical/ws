@@ -1,2 +1,10 @@
 # ws
-workspace
+
+具身智能工作区。项目代码按「项目源 / vendor 派系」以数字前缀组织，每个子项目作为
+git submodule 管理（详见 [AGENTS.md](AGENTS.md) 的新增 submodule 检查清单）。
+
+## series 目录表
+
+| 前缀 | 目录 | 项目 | 说明 |
+|---|---|---|---|
+| 100- | [100-openVLA](100-openVLA/) | OpenVLA | Prismatic-VLM 7B 单步动作预测；含 LIBERO 仿真评测链路（submodule：repos/openvla、repos/LIBERO） |
