@@ -10,3 +10,21 @@
 [submodule "200-video"]
 	path = 200-video
 	url = https://github.com/dream2physical/200-video.git
+[submodule "102-cosmos"]
+	path = 102-cosmos
+	url = https://github.com/dream2physical/102-cosmos.git
+[submodule "103-lingbot"]
+	path = 103-lingbot
+	url = https://github.com/dream2physical/103-lingbot.git
+[submodule "105-damo"]
+	path = 105-damo
+	url = https://github.com/dream2physical/105-damo.git
+[submodule "300-robots"]
+	path = 300-robots
+	url = https://github.com/dream2physical/300-robots.git
+[submodule "301-microduck"]
+	path = 301-microduck
+	url = https://github.com/dream2physical/301-microduck.git
+[submodule "302-kingkongrobotics"]
+	path = 302-kingkongrobotics
+	url = https://github.com/dream2physical/302-kingkongrobotics.git
