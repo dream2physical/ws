@@ -57,16 +57,21 @@
 | [`301-microduck`](301-microduck/) | Microduck 微型机械臂：`microduck`（Rust 板载运行时，gitlink）+ `microduck_rl`（mjlab + PPO 训练；.git 指针失效暂挂，见项目内 TODO） | 待定（根 `.venv` 与 `microduck_rl/.venv`，均 3.12） | ⚠️ | [START_HERE](301-microduck/START_HERE.md) |
 | [`302-kingkongrobotics`](302-kingkongrobotics/) | 金刚机器人 `jumper`（跳跃足式机器人，mjlab + rsl_rl；jumper gitlink） | `jumper/.venv`（3.12） | ⚠️ | [START_HERE](302-kingkongrobotics/START_HERE.md) |
 
+### 5xx · 具身数据 infra（采集 / 重定向 / 遥操作）
+
+| 目录 | 用途 | 环境 | 状态 | 入口 |
+|---|---|---|---|---|
+| [`500-umr`](500-umr/) | UMR：人体动作 → 点云对应 → 机器人 qpos 重定向（LAFAN1 跳舞 → Unitree G1；UMR vendored） | conda `umr` | ⚠️ | [START_HERE](500-umr/START_HERE.md) |
+| [`502-DexAgent`](502-DexAgent/) | DexAgent agentic Human2Sim2Robot：人类操作视频 → 灵巧手轨迹 → 随机化多视角训练视频（repos/DexAgent vendored） | conda `dexagent`（3.11，待建） | ⚠️ | [START_HERE](502-DexAgent/START_HERE.md) |
+| [`503-do-as-i-do`](503-do-as-i-do/) | Do as I Do：手物视频 6DoF 跟踪 → Sharpa Wave 重定向（MuJoCo Warp MPC）→ dual UR3e 回放（repos vendored） | conda：doasido_retargeting / sam3 / tapnet 已建（cu128），sam3d / hawor / deployment 待建 | 🟡 | [START_HERE](503-do-as-i-do/START_HERE.md) |
+
 ## 待迁移（原工作区已验证，本机尚未迁入）
 
 | 编号 | 项目 | 用途 |
 |---|---|---|
 | 201-colibri | colibri | 纯 C 的 GLM MoE 运行时（磁盘 / RAM / VRAM 分层加载专家） |
-| 500-umr | UMR | 人体动作 → 点云对应 → 机器人 qpos 重定向（LAFAN1 跳舞 → Unitree G1） |
 | 501-human-dexterous-teleop | 遥操作 | 人体姿态/手势识别、灵巧手遥操作、动捕数据采集（MediaPipe / MuJoCo / ROS2） |
-| 502-DexAgent | DexAgent | agentic Human2Sim2Robot：人类操作视频 → 灵巧手轨迹 → 随机化多视角训练视频 |
-| 503-do-as-i-do | Do as I Do | 手物视频 6DoF 跟踪 → Sharpa Wave 重定向（MuJoCo Warp MPC）→ dual UR3e 回放 |
-| 504-retargeting | 重定向 | PICO 动捕 + 手套 → G1 全身（IK/SONIC）+ Wuji/Dex3 手部；MuJoCo 回放、LeRobot v2.1 录制 |
+| 504-retargeting | 重定向 | PICO 动捕 + 手套 → G1 全身（IK/SONIC）+ Wuji/Dex3 手部；MuJoCo 回放、LeRobot v2.1 录制（G1 相关，与 104 衔接；是否并入 104 待定） |
 
 > 迁移时按 [AGENTS.md §7 检查清单](AGENTS.md)执行：git 整理 → push 到
 > `dream2physical/<目录名>` → ws 侧 `git submodule add` + 本表更新。

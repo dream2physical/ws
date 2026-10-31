@@ -28,3 +28,12 @@
 [submodule "302-kingkongrobotics"]
 	path = 302-kingkongrobotics
 	url = https://github.com/dream2physical/302-kingkongrobotics.git
+[submodule "500-umr"]
+	path = 500-umr
+	url = https://github.com/dream2physical/500-umr.git
+[submodule "502-DexAgent"]
+	path = 502-DexAgent
+	url = https://github.com/dream2physical/502-DexAgent.git
+[submodule "503-do-as-i-do"]
+	path = 503-do-as-i-do
+	url = https://github.com/dream2physical/503-do-as-i-do.git
