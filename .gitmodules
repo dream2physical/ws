@@ -1,3 +1,6 @@
 [submodule "100-openVLA"]
 	path = 100-openVLA
 	url = https://github.com/dream2physical/100-openVLA.git
+[submodule "101-pi-serial-models"]
+	path = 101-pi-serial-models
+	url = https://github.com/dream2physical/101-pi-serial-models.git
