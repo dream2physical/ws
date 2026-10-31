@@ -8,6 +8,11 @@
 新增一个子项目目录（即新增一个 submodule）时，必须逐项检查以下 4 类内容。
 下文以 `100-openVLA` 为例。
 
+> **主体应用型例外**：若第三方库是项目的主体应用（如 `200-video` 的 ComfyUI——
+> 启动命令、.venv、权重软链都挂在它内部），允许 submodule 放根级、权重索引写入
+> 应用文档（miniMax/README.md §4），不必强行迁到 `repos/` 前缀、也不必新建 models/；
+> 其余检查项（.gitignore、子 submodule gitlink）仍然适用。
+
 ### 1. 子 submodules（子项目内部嵌套的第三方仓库）
 
 - 子项目根目录应存在 `.gitmodules`，逐条核对 path 与 url（**HTTPS**，不用 SSH）

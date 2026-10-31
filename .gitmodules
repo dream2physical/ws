@@ -7,3 +7,6 @@
 [submodule "104-unitreerobotics"]
 	path = 104-unitreerobotics
 	url = https://github.com/dream2physical/104-unitreerobotics.git
+[submodule "200-video"]
+	path = 200-video
+	url = https://github.com/dream2physical/200-video.git
