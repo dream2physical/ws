@@ -38,6 +38,7 @@ NNN-project/
 ├── docs/            # 必需：专题文档，命名 NN-主题.md
 ├── repos/           # 新建项目必需：上游仓库以子模块形式放这里
 ├── [scripts/]       # 项目脚本，命名 NN_动词_对象.sh/.py
+├── [tests/]         # pytest 单元测试（仅测项目封装层；上游 submodule 自带测试不复制，见 §2.1）
 ├── [pics/]          # 实测截图 / 录屏
 └── [config/]        # 本地配置；含密钥时必须 gitignore
 ```
@@ -51,6 +52,22 @@ NNN-project/
 | 缺 `README.md` + `docs/` | 200-video |
 | `repos/` 的历史兼容 | 上游代码位置不一：100/101 用 `repos/`、102 用 `3rd/`、103 用 `lingbot-*` 系列目录、105/300/301/302 直接放根。**不迁移**；agent 找上游代码时按此定位，别假设一定在 `repos/` |
 | 整目录型子模块特例（待迁移） | `201-colibri`、`501-human-dexterous-teleop`：子模块 path 即项目目录本身，写在其内部的约定文件（README/START_HERE）**不进父仓库提交**，仅本地存在 |
+
+### 2.1 tests/ 与运行约定
+
+**tests/（pytest 单元测试）**：
+- 只测**项目自己的封装层**代码（坐标系转换、action adapter、配置解析、路径推导等），不加载模型权重、不跑仿真。
+- 上游 submodule 自带的 `tests/`（如 `repos/*/tests/`、`3rd/*/tests/`）**不复制、不并入**项目 `tests/`，需要时在 submodule 内独立运行。
+- `scripts/` 下的验证脚本（加载权重、跑 MuJoCo rollout、benchmark）属于**集成验证**，保留在 `scripts/`，不搬进 `tests/`。
+- 项目根需有 `pyproject.toml` 或 `pytest.ini`，至少配置 `testpaths = tests`；用 `pythonpath = .` 或 `src` 布局解决 import。
+- 项目 `.gitignore` 加 `.pytest_cache/`、`.coverage`、`htmlcov/`。
+- 运行：`pytest tests/`（已激活 venv）或 `uv run pytest tests/`（见下）。
+
+**uv run（推荐运行方式）**：
+- 项目优先用 `uv run` 执行命令，无需 `source .venv/bin/activate`；`uv run` 自动使用 `UV_PROJECT_ENVIRONMENT` 指向的项目 `.venv`。
+- 项目根有 `pyproject.toml` 时，可在 `[tool.uv.scripts]` 定义快捷命令（如 `verify = "python scripts/01_openvla_verify.py"`），直接 `uv run verify`。
+- 保留约定：`UV_PROJECT_ENVIRONMENT` 指向项目根 `.venv`、`UV_HTTP_TIMEOUT=600`；不要把 `UV_INDEX_URL` 写进 `.bashrc`。
+- 在 submodule 内部运行 submodule 自己的命令时（如 `repos/openvla` 内 `make`），不在项目根用 `uv run` 间接调用，直接进 submodule 目录执行。
 
 ## 3. 文档体系
 

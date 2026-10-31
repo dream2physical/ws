@@ -80,9 +80,6 @@
 
 | 目录 | 说明 | 状态 |
 |---|---|---|
-| `models/` | 模型权重软链统一目录（指向 `~/.cache/modelscope`、`~/.cache/huggingface`） | 待建（各项目内已有） |
-| `datasets/` | 数据集位置索引（实体数据留各项目内：aloha / libero / pusht 等 lerobot v2） | 待建 |
-| `assets/` | 仿真资产（`mujoco/mujoco_menagerie` 机器人模型库） | 待建 |
 | [`scripts/`](scripts/) | 统一部署与环境脚本（PyTorch / RTX 5090、venv editable 检查、git 配置核查） | ✅ |
 | `docs/` | 工作区文档：目录重组方案、模型测试目录、具身智能资料 | 待建 |
 
@@ -117,9 +114,25 @@ python -c "import torch; print(f'PyTorch {torch.__version__}, CUDA: {torch.cuda.
 # 期望: PyTorch 2.11.0+cu1xx, CUDA: True, GPU: NVIDIA GeForce RTX 5090
 ```
 
+## 获取代码
+
+工作区本身是 git 仓库，每个编号项目是独立子模块（远端均为 `https://github.com/dream2physical/<目录名>.git`，见 `.gitmodules`）。
+
+```bash
+# 1. 下载整个工作区（含全部子模块，首次较慢）
+git clone --recurse-submodules https://github.com/dream2physical/ws.git
+
+# 2. 只下载某一个项目（独立仓库，不依赖 ws）
+git clone https://github.com/dream2physical/100-openVLA.git
+
+# 3. 已 clone ws，但未带子模块，按需拉取单个项目
+cd ~/ws
+git submodule update --init 101-pi-serial-models
+```
+
 ## 子模块按需拉取
 
-10 个子模块默认不随 `git clone` 下载，按需拉取；完整路径清单见 [`.gitmodules`](.gitmodules)。
+13 个子模块默认不随 `git clone` 下载，按需拉取；完整路径清单见 [`.gitmodules`](.gitmodules)。
 
 ```bash
 cd ~/ws
