@@ -40,7 +40,7 @@
 | [`101-pi-serial-models`](101-pi-serial-models/) | π0 / π0.5 与 ACT 策略训练与评估（lerobot v0.6.2）；ALOHA 双臂 + LIBERO 两条评测链路（submodule：repos/lerobot-main） | `.venv312`（3.12） | ✅ | [START_HERE](101-pi-serial-models/START_HERE.md) |
 | [`102-cosmos`](102-cosmos/) | NVIDIA Cosmos 世界模型（RoboLab + cosmos-framework）；视频预测 + 动作策略（submodule：3rd/RoboLab、3rd/cosmos-framework） | conda `cosmos`（3.12）+ `3rd/cosmos-framework/.venv`（3.13） | ✅ | [START_HERE](102-cosmos/START_HERE.md) |
 | [`103-lingbot`](103-lingbot/) | Lingbot 系列：depth（深度补全）/ video（MoE 视频生成）/ world-v2（交互世界模型）/ vla-v2（根级 submodule：lingbot-* × 4） | 多套；depth 用 conda `lingbot-depth`，其余待定 | 🟡 | [START_HERE](103-lingbot/START_HERE.md) |
-| [`104-unitreerobotics`](104-unitreerobotics/) | 宇树 UnifoLM-WMA 世界模型-动作；视频预测 + 动作生成的自回归交互推理（submodule：repos/unifolm-world-model-action；repos/unitree_rl_mjlab 待补 gitlink） | `.venv`（3.10） | ✅ | [START_HERE](104-unitreerobotics/START_HERE.md) |
+| [`104-unitreerobotics`](104-unitreerobotics/) | 宇树双子项目：UnifoLM-WMA 世界模型-动作交互推理 + unitree_rl_mjlab（mjlab+PPO）RL 运动控制训练（submodule：repos/unifolm-world-model-action、repos/unitree_rl_mjlab） | `.venv`（3.10，推理）+ conda `unitree_rl_mjlab`（3.11，训练） | ✅ | [START_HERE](104-unitreerobotics/START_HERE.md) |
 | [`105-damo`](105-damo/) | 达摩院：RynnBrain（具身多模态理解，fork）+ RynnWorld-4D（4D 世界模型）（根级 submodule × 2） | 待定 | 🟡 | [START_HERE](105-damo/START_HERE.md) |
 
 ### 2xx · 非具身模型
