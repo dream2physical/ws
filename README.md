@@ -54,7 +54,7 @@
 
 | 目录 | 用途 | 环境 | 状态 | 入口 |
 |---|---|---|---|---|
-| [`300-robots`](300-robots/) | RynnMotion 机器人运动框架（异构硬件统一抽象：9 家厂商真机驱动 + 12 款 MuJoCo 机械臂）+ `sim_robot` PI0-UR5E 仿真（RynnMotion gitlink；sim_robot vendored） | 待定（`sim_robot` 用系统 `python3` + mujoco） | 🟡 | [START_HERE](300-robots/START_HERE.md) |
+| [`300-robots`](300-robots/) | Motion 机器人运动框架（异构硬件统一抽象：9 家厂商真机驱动 + 12 款 MuJoCo 机械臂）+ `sim_robot` PI0-UR5E 仿真（Motion gitlink；sim_robot vendored） | 待定（`sim_robot` 用系统 `python3` + mujoco） | 🟡 | [START_HERE](300-robots/START_HERE.md) |
 | [`301-microduck`](301-microduck/) | Microduck 微型机械臂：`microduck`（Rust 板载运行时，gitlink）+ `microduck_rl`（mjlab + PPO 训练；.git 指针失效暂挂，见项目内 TODO） | 待定（根 `.venv` 与 `microduck_rl/.venv`，均 3.12） | ⚠️ | [START_HERE](301-microduck/START_HERE.md) |
 | [`302-kingkongrobotics`](302-kingkongrobotics/) | 金刚机器人 `jumper`（跳跃足式机器人，mjlab + rsl_rl；jumper gitlink） | `jumper/.venv`（3.12） | ⚠️ | [START_HERE](302-kingkongrobotics/START_HERE.md) |
 
