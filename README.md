@@ -48,6 +48,7 @@
 | 目录 | 用途 | 环境 | 状态 | 入口 |
 |---|---|---|---|---|
 | [`200-video`](200-video/) | ComfyUI + MiniMax 视频生成工作流（主体应用型：根级 submodule ComfyUI，权重软链见 miniMax/README.md §4） | `ComfyUI/.venv`（3.10） | ✅ | [START_HERE](200-video/START_HERE.md) |
+| [`201-physicalRSI`](201-physicalRSI/) | RoboRSI 具身智能 RSI（机器人自进化）讲解：Manager/Planner/Engineer/Reviewer 多智能体 harness + TSR 技能精炼，LIBERO 120 任务（submodule：repos/RoboRSI） | 待定（上游 py3.12+，uv.lock） | ⚠️ | [README](201-physicalRSI/README.md) |
 
 ### 3xx · 真机部署 / 人形机器人 / 趣味复现
 
@@ -69,7 +70,6 @@
 
 | 编号 | 项目 | 用途 |
 |---|---|---|
-| 201-colibri | colibri | 纯 C 的 GLM MoE 运行时（磁盘 / RAM / VRAM 分层加载专家） |
 | 501-human-dexterous-teleop | 遥操作 | 人体姿态/手势识别、灵巧手遥操作、动捕数据采集（MediaPipe / MuJoCo / ROS2） |
 | 504-retargeting | 重定向 | PICO 动捕 + 手套 → G1 全身（IK/SONIC）+ Wuji/Dex3 手部；MuJoCo 回放、LeRobot v2.1 录制（G1 相关，与 104 衔接；是否并入 104 待定） |
 
@@ -132,7 +132,7 @@ git submodule update --init 101-pi-serial-models
 
 ## 子模块按需拉取
 
-13 个子模块默认不随 `git clone` 下载，按需拉取；完整路径清单见 [`.gitmodules`](.gitmodules)。
+14 个子模块默认不随 `git clone` 下载，按需拉取；完整路径清单见 [`.gitmodules`](.gitmodules)。
 
 ```bash
 cd ~/ws

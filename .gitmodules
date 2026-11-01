@@ -19,6 +19,9 @@
 [submodule "200-video"]
 	path = 200-video
 	url = https://github.com/dream2physical/200-video.git
+[submodule "201-physicalRSI"]
+	path = 201-physicalRSI
+	url = https://github.com/dream2physical/201-physicalRSI.git
 [submodule "300-robots"]
 	path = 300-robots
 	url = https://github.com/dream2physical/300-robots.git

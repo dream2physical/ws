@@ -23,7 +23,7 @@
 
 - 目录命名 `NNN-kebab-case`，专有名词保留原大小写（`100-openVLA`、`502-DexAgent`）。
 - 各项目用途 / 环境 / 验证状态：查根 README 索引表；怎么跑：查项目 START_HERE.md。
-- **本机现状**：已迁移 1xx（100–105）、200、300–302；2xx 其余与 5xx 全部、公共底座
+- **本机现状**：已迁移 1xx（100–105）、2xx（200–201）、300–302；5xx 全部、公共底座
   models/datasets/assets/docs 尚未迁移（见根 README「待迁移」段）。
 
 ## 2. 子项目标准结构
@@ -51,7 +51,7 @@ NNN-project/
 | 缺 `README.md`（START_HERE 已有，补齐时从 START_HERE 拆分详细内容） | 102、103、105、301、302 |
 | 缺 `README.md` + `docs/` | 200-video |
 | `repos/` 的历史兼容 | 上游代码位置不一：100/101 用 `repos/`、102 用 `3rd/`、103 用 `lingbot-*` 系列目录、105/300/301/302 直接放根。**不迁移**；agent 找上游代码时按此定位，别假设一定在 `repos/` |
-| 整目录型子模块特例（待迁移） | `201-colibri`、`501-human-dexterous-teleop`：子模块 path 即项目目录本身，写在其内部的约定文件（README/START_HERE）**不进父仓库提交**，仅本地存在 |
+| 整目录型子模块特例（待迁移） | `501-human-dexterous-teleop`：子模块 path 即项目目录本身，写在其内部的约定文件（README/START_HERE）**不进父仓库提交**，仅本地存在 |
 
 ### 2.1 tests/ 与运行约定
 
