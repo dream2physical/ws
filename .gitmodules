@@ -31,6 +31,9 @@
 [submodule "302-kingkongrobotics"]
 	path = 302-kingkongrobotics
 	url = https://github.com/dream2physical/302-kingkongrobotics.git
+[submodule "303-mimic"]
+	path = 303-mimic
+	url = https://github.com/dream2physical/303-mimic.git
 [submodule "500-umr"]
 	path = 500-umr
 	url = https://github.com/dream2physical/500-umr.git
