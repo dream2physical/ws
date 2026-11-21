@@ -43,3 +43,9 @@
 [submodule "503-do-as-i-do"]
 	path = 503-do-as-i-do
 	url = https://github.com/dream2physical/503-do-as-i-do.git
+[submodule "504-Motion2MixamoRig"]
+	path = 504-Motion2MixamoRig
+	url = https://github.com/dream2physical/504-Motion2MixamoRig.git
+[submodule "700-docking"]
+	path = 700-docking
+	url = https://github.com/xiaoxiaomengmeng/700-docking.git
